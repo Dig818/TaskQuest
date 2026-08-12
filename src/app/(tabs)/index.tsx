@@ -32,7 +32,7 @@ export default function HomeScreen() {
         <View style={styles.statsRow}>
           <View style={[styles.statCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
             <Text style={[styles.statNumber, { color: theme.primary }]}>0</Text>
-            <Text style={[styles.statLabel, { color: theme.textSecondary }]}>Today's Tasks</Text>
+            <Text style={[styles.statLabel, { color: theme.textSecondary }]}>Today&apos;s Tasks</Text>
           </View>
           <View style={[styles.statCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
             <Text style={[styles.statNumber, { color: theme.success }]}>0</Text>
